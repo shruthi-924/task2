@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ApexPlanet Task-2</title>
+  <link rel="stylesheet" href="task2.css" />
+</head>
+<body>
+  <header>
+    <h1>ApexPlanet Internship - Task 2</h1>
+    <p>Intermediate HTML, CSS & JavaScript</p>
+  </header>
+
+  <main class="container">
+    <!-- Contact Form -->
+    <section class="form-section">
+      <h2>Contact Form</h2>
+      <form id="contactForm" onsubmit="return validateForm()">
+        <label>Name:</label>
+        <input type="text" id="name" required /> m          vvvvv/;............./
+        
+        <label>Email:</label>
+        <input type="email" id="email" required />
+        
+        <label>Message:</label>
+        <textarea id="message" required></textarea>
+        
+        <button type="submit">Submit</button>
+        <p id="formFeedback"></p>
+      </form>
+    </section>
+
+    <!-- To-Do List -->
+    <section class="todo-section">
+      <h2>To-Do List</h2>
+      <input type="text" id="todoInput" placeholder="Add a task..." />
+      <button onclick="addTask()">Add</button>
+      <ul id="todoList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ApexPlanet Software Pvt Ltd</p>
+  </footer>
+
+  <script src="task2.js"></script>
+</body>
+</html>

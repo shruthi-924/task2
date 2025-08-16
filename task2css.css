@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, sans-serif;
+    background: #f0fdfc;
+    color: #003c2f;
+    padding: 20px;
+  }
+  header {
+    text-align: center;
+    background: #004d40;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #004d40;
+    color: white;
+  }
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-around;
+  }
+  
+  /* Contact Form */
+  .form-section {
+    background: #e0f2f1;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  form label {
+    margin-top: 10px;
+  }
+  form input, form textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+  }
+  form button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #00796b;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  form button:hover {
+    background-color: #004d40;
+  }
+  #formFeedback {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  /* To-Do List */
+  .todo-section {
+    background: #e8f5e9;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .todo-section input {
+    width: 70%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+  }
+  .todo-section button {
+    padding: 8px 12px;
+    background: #00796b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  .todo-section button:hover {
+    background: #004d40;
+  }
+  #todoList {
+    list-style: none;
+    margin-top: 15px;
+  }
+  #todoList li {
+    padding: 8px;
+    margin: 5px 0;
+    background: #c8e6c9;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+  }
+  .remove-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+ 
